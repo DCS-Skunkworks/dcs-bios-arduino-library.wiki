@@ -5,22 +5,91 @@
 * DCS-BIOS Lua files - [Flight Panels Release](https://github.com/DCSFlightpanels/dcs-bios)
 * DCS-BIOS Arduino library [This repo](https://github.com/talbotmcinnis/dcs-bios-arduino-library)
 
+## Hardware required
+* Arduino UNO or MEGA
+* Switches, LEDS, etc
+* Wire
+
 ## Knowledge required
 * Basic Arduino programming (or willingness to learn)
 * Basic wiring
 * Patience :) 
 
 ## Install Steps
-* Make sure you have opened both DCS and Arduino tools to ensure library paths are generated
-* Git checkout both the LUA and Arduino files into your documents
-1. In windows explorer: right click -> GitClone
-2. Use these 2 URLS (from above links)
-     https://github.com/talbotmcinnis/dcs-bios-arduino-library.git
-     https://github.com/DCSFlightpanels/dcs-bios.git
-* 
+1. Make sure you have opened both DCS and Arduino tools to ensure library paths are generated
+2. Git checkout both the LUA and Arduino files into your documents
+* In windows explorer: right click -> GitClone
+* Use these 2 URLS (from above links)  
+https://github.com/talbotmcinnis/dcs-bios-arduino-library.git  
+https://github.com/DCSFlightpanels/dcs-bios.git
+3. Configure DCS-BIO (follow tutorial on [Flight Panels Wiki](https://github.com/DCSFlightpanels/dcs-bios))
+* Copy folder dcs-bios->scripts->DCS-BIOS into your saved games folder C:\Users\_<username>_\Saved Games\DCS\scripts\
+* Copy Export.lua into C:\Users\<username>\Saved Games\DCS\scripts\
+4. Install SOCAT
+* Extract socat tools from dcs-bios->program->socat
+* Verify connect serial port icon opens a socat terminal, double click dcs-bios/programs->connect-serial-port.cmd
+5. Install Arduino library (from git checkout)
+*  Copy folder dcs-bios-arduino-library to C:\Users\_<username>_\Documents\Arduino\libraries  
+**Note 1: There is a copy of this library in the dcs-bios repo but it may be out of date from latest**  
+**Note 2: Many DCS-BIOS status variables tie directly to memory addresses within the game. Your DCS, DCS-BIOS, and Arduino code need to stay in sync, if you update DCS expect to update DCS-BIOS lua and Arduino code.**  
+## Making your first sketch
+1. Open control-ref documents using web browser via  
+file:///C:/Users/_<username>_/Saved%20Games/DCS/scripts/DCS-BIOS/doc/control-reference.html
+2. Open Arduino IDE
+3. Paste Default template
+```
+#define DCSBIOS_DEFAULT_SERIAL
 
-* Installing the library from a release
-* Installing from checked out code (including hardlink)
+#include "DcsBios.h"
+
+/* paste code snippets from the reference documentation here */
+
+void setup() {
+  DcsBios::setup();
+}
+
+void loop() {
+  DcsBios::loop();
+}
+```
+4. Compile and upload to board with => icon  
+**Congratulations you made your first DCS-BIOS Arduino script, now lets make it do something useful and test it**
+
+## Adding a switch and LED
+Each aircraft has unique hardware settings, using the control-reference.html find the available commands  
+For this example we will use the F-16C Block 50 module by selecting F-16C_50 from the module drop-down  
+1. Copy and past the example source code for the signal to be controlled into your project above void setup() where indicated  
+**Note Simple gives a basic control while Advanced gives alternate control options for each variable**  
+```
+DcsBios::Switch2Pos seatEjectSafe("SEAT_EJECT_SAFE", PIN);
+DcsBios::LED lightSeatNot(0x4472, 0x0400, PIN);
+```
+2. Specify the PIN number tied to your switch or LED  
+[Wiring Basics and Examples](Wiring-Examples)
+2. Update 
+```
+/*
+     Simple Example  
+*/
+#define DCSBIOS_DEFAULT_SERIAL
+
+#include "DcsBios.h"
+
+
+DcsBios::Switch2Pos seatEjectSafe("SEAT_EJECT_SAFE", 53);
+DcsBios::LED lightSeatNot(0x4472, 0x0400, LED_BUILTIN);
+
+
+void setup() {
+  DcsBios::setup();
+}
+
+void loop() {
+  DcsBios::loop();
+}
+```
+
+
 * Configuring Arduino sketch
 * Building
 * Deploying
