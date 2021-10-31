@@ -1,7 +1,7 @@
 ## Software required to use DCS-bios Arduino library
 * Git tools  [TortioseGit](https://tortoisegit.org/)
 * [Arduino IDE](https://www.arduino.cc/en/software)
-* Digital Combat Simulator (DCS) - [Steam](https://store.steampowered.com/app/223750/DCS_World_Steam_Edition/)or [ED Stand-alone](https://www.digitalcombatsimulator.com/en/)
+* Digital Combat Simulator (DCS) - [Steam](https://store.steampowered.com/app/223750/DCS_World_Steam_Edition/) or [ED Stand-alone](https://www.digitalcombatsimulator.com/en/)
 * DCS-BIOS Lua files - [Flight Panels Release](https://github.com/DCSFlightpanels/dcs-bios)
 * DCS-BIOS Arduino library [This repo](https://github.com/talbotmcinnis/dcs-bios-arduino-library)
 
@@ -94,5 +94,5 @@ void loop() {
 5. Start DCS -> Enter cockpit (instant action -> ready on ramp)
 * Toggle seat arm switch and verify both in-game switch and Arduino LED operate
 6. You can repeat these steps for all available controls in DCS  
-**Note 1: You do NOT need to close DCS in order to modify your Arduino design**
-**Note 2: You DO need to close SOCAT in order to reprogram the Arduino **  
+**Note 1: You do NOT need to close DCS in order to modify your Arduino design**  
+**Note 2: You DO need to close SOCAT in order to reprogram the Arduino**  
