@@ -93,6 +93,6 @@ void loop() {
 * After the timeout expires, toggle the switch and verify SEAT_EJECT_SAFE commands are observed
 5. Start DCS -> Enter cockpit (instant action -> ready on ramp)
 * Toggle seat arm switch and verify both in-game switch and Arduino LED operate
-6. You can repeat these steps for all available controls in DCS
+6. You can repeat these steps for all available controls in DCS  
 **Note 1: You do NOT need to close DCS in order to modify your Arduino design**
 **Note 2: You DO need to close SOCAT in order to reprogram the Arduino **  
