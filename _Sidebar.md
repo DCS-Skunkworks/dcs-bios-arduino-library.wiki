@@ -1,10 +1,20 @@
 # DCS-BIOS Arduino Library
 * [Home][home]
+>* [Overview][overview]
+>* [Getting Started][getting-started]
+>* [History, branches and forks, oh-my!][branches]
+>* [Supported Hardware][hardware]
+>* [Wiring Examples][wiring]
 * [Controls][controls]
-** [Switch2Pos][switch2pos]
+>* [Switch2Pos][switch2pos]
 * [Debugging][debugging]
 
 [home]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki
+[overview]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Overview
+[getting-started]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Getting-Started
+[branches]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/History,-branches-and-forks,-oh-my!
+[hardware]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Supported-Hardware
 [controls]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Controls
 [debugging]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Debugging
+[wiring]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Wiring-Examples
 [switch2pos]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Switch2Pos
