@@ -7,6 +7,7 @@
 >* [Wiring Examples][wiring]
 * [Controls][controls]
 >* [Switch2Pos][switch2pos]
+>* [Switch3Pos][switch3pos]
 * [Debugging][debugging]
 
 [home]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki
@@ -18,3 +19,4 @@
 [debugging]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Debugging
 [wiring]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Wiring-Examples
 [switch2pos]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Switch2Pos
+[switch3pos]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Switch3Pos
