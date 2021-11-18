@@ -4,6 +4,9 @@ Switch2PosT
 ## Description
 Common 2 position (ON-OFF) switch.
 
+![](https://github.com/talbotmcinnis/dcs-bios-arduino-library/blob/master/documentation/images/Switch2Pos-DCS.png)
+![](https://github.com/talbotmcinnis/dcs-bios-arduino-library/blob/master/documentation/images/Switch2Pos-Physical.png)
+
 ## Standard Template Name
 Switch2Pos
 
