@@ -11,6 +11,7 @@
 >* [SwitchMultiPos][switchMultipos]
 >* [AnalogMultiPos][analogMultipos]
 >* [BcdWheel][BcdWheel]
+>* [Obsolete][Obsolete]
 * [Debugging][debugging]
 
 [home]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki
@@ -26,3 +27,4 @@
 [switchMultipos]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/SwitchMultiPos
 [analogMultipos]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/AnalogMultiPos
 [BcdWheel]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/BcdWheel
+[Obsolete]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Obscure-Obsolete-Controls
