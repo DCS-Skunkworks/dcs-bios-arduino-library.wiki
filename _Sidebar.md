@@ -12,6 +12,7 @@
 >* [AnalogMultiPos][analogMultipos]
 >* [BcdWheel][BcdWheel]
 >* [ActionButton][ActionButton]
+>* [ToggleButton][ToggleButton]
 >* [Obsolete Controls][Obsolete]
 * [Debugging][debugging]
 
@@ -29,4 +30,5 @@
 [analogMultipos]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/AnalogMultiPos
 [BcdWheel]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/BcdWheel
 [ActionButton]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/ActionButton
+[ToggleButton]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/ToggleButton
 [Obsolete]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Obscure-Obsolete-Controls
