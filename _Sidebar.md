@@ -1,11 +1,11 @@
 # DCS-BIOS Arduino Library
-* [Home][home]
+### [Home][home]
 >* [Overview][overview]
 >* [Getting Started][getting-started]
 >* [History, branches and forks, oh-my!][branches]
 >* [Supported Hardware][hardware]
 >* [Wiring Examples][wiring]
-* [Controls][controls]
+### [Inputs (Simpit -> DCS)][controls]
 >* [Switch2Pos][switch2pos]
 >* [Switch3Pos][switch3pos]
 >* [SwitchMultiPos][switchMultipos]
@@ -14,6 +14,8 @@
 >* [ActionButton][ActionButton]
 >* [ToggleButton][ToggleButton]
 >* [Obsolete Controls][Obsolete]
+### Outputs (DCS -> Simpit)
+>* [Dimmer][Dimmer]
 * [Debugging][debugging]
 
 [home]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki
@@ -32,3 +34,4 @@
 [ActionButton]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/ActionButton
 [ToggleButton]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/ToggleButton
 [Obsolete]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Obscure-Obsolete-Controls
+[Dimmer]: https://github.com/talbotmcinnis/dcs-bios-arduino-library/wiki/Dimmer
