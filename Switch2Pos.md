@@ -29,5 +29,4 @@ Switch2Pos
 
 ### Example 3
 `typedef DcsBios::Switch2PosT<200> LowPrioritySwitch2Pos; // A custom switch that will use less cpu on each loop`
-
 `LowPrioritySwitch2Pos("AHCP_CICU", 1);`
