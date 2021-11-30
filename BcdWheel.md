@@ -28,5 +28,4 @@ BcdWheel
 
 ### Example 2
 `typedef DcsBios::BcdWheelT<200> LowPriorityBcdWheel; // A custom BCD control that will use less cpu on each loop`
-
 `LowPriorityBcdWheel("IFF_MODE3A_WHEEL4", 42, 43, 44);`
