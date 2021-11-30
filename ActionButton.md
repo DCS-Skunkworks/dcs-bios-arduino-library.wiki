@@ -23,13 +23,12 @@ ActionButton
 * pollIntervalMs - Time in milliseconds between times this control should be sampled.  Increase for less time sensitive controls to lower the CPU load required for this control.
 
 ### Example 1
-`DcsBios::ActionButton canopyDisengageToggle("CANOPY_DISENGAGE", "TOGGLE", 1);; // Pin 1 will toggle the state of the canopy actuator disengage lever each time the control has a rising edge`
+`DcsBios::ActionButton canopyDisengageToggle("CANOPY_DISENGAGE", "TOGGLE", 1); // Pin 1 will toggle the state of the canopy actuator disengage lever each time the control has a rising edge`
 
 ### Example 2
 `DcsBios::ActionButton iffDec("IFF_CODE", "INC", 1);
-DcsBios::ActionButton iffInc("IFF_CODE", "DEC", 27);  // Hack 2 pins in a rotary control to increment/decrement IFF_CODE to work around a DCS bug.
+DcsBios::ActionButton iffInc("IFF_CODE", "DEC", 27);  // Hack 2 pins in a rotary control to increment/decrement IFF_CODE to work around a DCS bug.`
 
 ### Example 3
 `typedef DcsBios::ActionButtonT<200> LowPriorityActionButton; // A custom switch that will use less cpu on each loop`
-
 `ActionButton("AHCP_CICU", "1", 1); // Force CICU ON every time the button is activated`
