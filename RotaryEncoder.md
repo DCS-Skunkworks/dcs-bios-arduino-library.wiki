@@ -26,7 +26,7 @@ RotaryEncoder
 
 ## Wiring Notes
 
-Note that there are a few common variants of rotary encoders.  Firstly the encoder must be a quadrature incremental encoder.  Mechanical encoders are the simplest, with just 2 pins and ground required, however be aware that these can have debouncing issues with arduinos and can be difficult to tune.  Optical encoders require extra pins for power, but product cleaner signals and are recommended for us.
+Note that there are a few common variants of rotary encoders.  Firstly the encoder must be a quadrature incremental encoder.  Mechanical encoders are the simplest, with just 2 pins and ground required, however be aware that these can have debouncing issues with arduinos and can be difficult to tune.  Optical encoders require extra pins for power, but product cleaner signals and are recommended for use.
 
 Also note that the sampling rate of your arduino must be sufficiently fast to detect every change in the encoder position.  If you have any slow code in your loop you may experience missed turns.
 
