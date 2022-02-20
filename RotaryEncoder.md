@@ -37,6 +37,6 @@ Lastly, note that many rotary encoders include a push button which can be utiliz
 
 
 ### Example 2
-`typedef DcsBios::RotaryEncoderT<POLL_EVERY_TIME, dcsbios:: FOUR_STEPS_PER_DETENT> FourStepRotaryEncoder; // A custom rotary encoder with four quadrature steps per physical detent.`
+`typedef DcsBios::RotaryEncoderT<POLL_EVERY_TIME, DcsBios:: FOUR_STEPS_PER_DETENT> FourStepRotaryEncoder; // A custom rotary encoder with four quadrature steps per physical detent.`
 
 `FourStepRotaryEncoder tacan1("TACAN_1", "DEC", "INC", 0, 1);`
