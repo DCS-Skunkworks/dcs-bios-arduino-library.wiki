@@ -2,6 +2,8 @@ Most Arduino boards.
 
 ## Confirmed
 * Arduino Due
+* Arduino Uno
+* Arduino Mega
 
 * STM32 Using https://www.stm32duino.com/
 * STM32 Using Sparkfun BSP - As of 0.3.7
