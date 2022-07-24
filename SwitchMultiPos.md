@@ -21,6 +21,15 @@ SwitchMultiPos
 `template <unsigned long pollIntervalMs = POLL_EVERY_TIME>`
 * pollIntervalMs - Time in milliseconds between times this control should be sampled.  Increase for less time sensitive controls to lower the CPU load required for this control.
 
+# Special Behaviours
+A single pin can be given the value `DcsBios::PIN_NC` indicating that the pin is Not Connected.  SwitchMultiPos has a special behaviour where a pin given this value is sent my default when no other pins are active.  This has a special application for the A-10 emergency trim switch which requires a "center" position to return even after any of the directions are released.
+
+`// Center pos is not connected, so define PIN_NC so that it will return to center when no other pin is active`
+
+`const byte efcpEmerTrimPins[5] = {DcsBios::PIN_NC, 2, 1, 3, 0};`
+
+`DcsBios::SwitchMultiPos efcpEmerTrim("EFCP_EMER_TRIM", efcpEmerTrimPins, 5);`
+
 ### Example 1
 `const byte tacanModePins[5] = {8, 9, 10, 11, 12};`
 
