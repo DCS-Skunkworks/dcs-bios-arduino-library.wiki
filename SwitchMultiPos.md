@@ -2,7 +2,7 @@
 SwitchMultiPosT
 
 ## Description
-Common N position switch.
+Common N position switch where only one position at at time can be active.  Also usable for 4 and 5 way switches.
 
 ![](https://github.com/talbotmcinnis/dcs-bios-arduino-library/blob/master/documentation/images/SwitchMultiPos-DCS.png)
 ![](https://github.com/talbotmcinnis/dcs-bios-arduino-library/blob/master/documentation/images/SwitchMultiPos-Physical.png)
